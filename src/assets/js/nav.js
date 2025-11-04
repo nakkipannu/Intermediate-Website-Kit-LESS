@@ -249,3 +249,12 @@
 	init.inertState();
 	init.eventListeners();
 })();
+
+ // This script adds a class to the body after scrolling 100px
+    // and we used these body.scroll styles to create some on scroll 
+    // animations with the navbar
+    
+	const body = document.body;
+	document.addEventListener("scroll", () => {
+	body.classList.toggle("scroll", window.scrollY >= 100);
+	});
